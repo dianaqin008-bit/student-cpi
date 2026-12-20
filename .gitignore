@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+.ipynb_checkpoints/
+
+# Full Statistics Canada tables (large). Rebuilt by refresh_data.py.
+data/raw/
