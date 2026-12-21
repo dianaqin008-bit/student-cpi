@@ -10,16 +10,10 @@ The headline CPI prices the average Canadian household's basket: owned homes, ca
 
 ## Findings
 
-<!-- TODO(you): this section is the point of the project. Replace it with two or
-three specific things you found, in your own words. Places to look:
-  - Is the gap positive or negative, and does the answer flip when you change
-    the start month (try 2019, 2021 and 1990)?
-  - Which single item drives the gap, and what happened to Ontario tuition in
-    September 2019?
-  - How much does the answer move if you shift 10 points of weight from
-    tuition to rent? What does that say about how much the weights matter? -->
-
-_To be written._
+- With the default student basket, prices in Canada rose 19.3% from November 2021 to November 2026, against 17.4% for the headline CPI. A student's inflation was 1.9 points higher over those five years.
+- Rent explains the gap. Rent rose 29.3% and is 35% of the student basket, which adds 4.2 points to the gap on its own. Tuition (up 11.2%) and phone plans (down 16.4%) pull it back by 1.9 and 1.0 points.
+- The answer flips with the start date. Measured from January 2019, the student basket rose less than the headline: 2.9 points less in Canada and 7.2 points less in Ontario. The Ontario tuition index fell by 8.9% in September 2019, when the province cut domestic tuition fees by 10%, and in November 2026 it is still 1.9% below its January 2019 level.
+- The basket weights are an assumption, not survey data, so these numbers describe one plausible student and not all students.
 
 ## Results from the first run (2026-12-20)
 
@@ -144,7 +138,7 @@ Licence: [Statistics Canada Open Licence](https://www.statcan.gc.ca/en/reference
 - [x] Statistics Canada data for Canada and Ontario, cached as a small CSV
 - [x] Tiles, index and inflation charts, contribution chart, table view
 - [ ] Review the default weights against your own budget
-- [ ] Write the Findings section
+- [x] Write the Findings section
 - [ ] Deploy on Streamlit Community Cloud and link it above
 - [ ] Save or share a basket through the page address
 - [ ] Compare Ontario cities (only rent and All-items are published for cities)
